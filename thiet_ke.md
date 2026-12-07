@@ -1,4 +1,4 @@
-# Thiết kế script `truoc_khi_giao.js` (Bài S1)
+# Thiết kế script `truoc_khi_giao.js` 
 
 ## 1. Mục tiêu và nguyên tắc thiết kế
 
